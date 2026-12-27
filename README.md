@@ -18,3 +18,6 @@ https://github.com/microsoft/winget-cli/commit/ed545f996acd36e9b4b277949abc7f62e
 # Report winget issues
 - https://github.com/microsoft/winget-pkgs/issues
 - https://github.com/microsoft/winget-cli/issues
+
+# License
+This project is licensed under the [Claude Code Refusal License](LICENSE).
